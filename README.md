@@ -1,21 +1,19 @@
 # Hi, I'm Abdullah Mahmoudian 👋
 
-### Freelance Computer Vision Engineer | Custom AI Solutions for Image and Video Analysis
+### Freelance Computer Vision Engineer | Custom AI Solutions for Image & Video Analysis
 
-I build computer vision solutions that help businesses and teams extract useful information from images and videos.
+I help businesses, startups, and research teams turn visual data into practical solutions using computer vision and deep learning.
 
-My focus is on developing practical AI systems for visual analysis, including object detection, image classification, image segmentation, and object tracking.
+I develop custom solutions for analyzing images and videos, automating visual tasks, and extracting meaningful information from visual data.
 
-I'm interested in collaborating with startups, businesses, research teams, and software agencies that need custom computer vision solutions.
-
-## 🚀 Services
+## 🚀 What I Can Help You Build
 
 - **Object Detection:** Detect and locate objects in images and videos.
 - **Object Tracking:** Track objects across video frames.
-- **Image Classification:** Classify images using deep learning models.
-- **Image Segmentation:** Identify and separate regions or objects within images.
-- **Custom Computer Vision Development:** Build and evaluate models for specific visual problems.
-- **Prototyping & Model Evaluation:** Develop proof-of-concept solutions and evaluate model performance.
+- **Image Classification:** Automatically classify images using deep learning.
+- **Image Segmentation:** Identify and separate objects or regions within images.
+- **Custom Computer Vision Solutions:** Develop models tailored to specific visual problems.
+- **Prototyping & Model Evaluation:** Build proof-of-concept solutions and evaluate model performance.
 
 ## 🛠️ Technologies
 
@@ -28,7 +26,7 @@ I'm interested in collaborating with startups, businesses, research teams, and s
 
 ### COVID-19 Chest X-ray Classification
 
-A lightweight CNN project for classifying chest X-ray images into four categories:
+A lightweight CNN project that classifies chest X-ray images into four categories:
 
 - COVID-19
 - Lung Opacity
@@ -37,18 +35,30 @@ A lightweight CNN project for classifying chest X-ray images into four categorie
 
 The project includes model architecture, evaluation, and visualization.
 
-[View Project on GitHub](https://github.com/Abdullah-7799/COVID19-chest-xray-classification)
+🔗 [View Project on GitHub](https://github.com/Abdullah-7799/COVID19-chest-xray-classification)
 
 *This is an experimental research project and is not intended for clinical diagnosis.*
 
-## 🤝 Let's Work Together
+## 🤝 How We Can Work Together
 
-Have a computer vision problem that needs a custom solution?
+I can help you with:
 
-I'm open to freelance projects and technical collaborations involving image and video analysis.
+- Developing a custom computer vision prototype.
+- Building or adapting deep learning models.
+- Analyzing images and video streams.
+- Evaluating and improving existing computer vision solutions.
+
+I aim to understand your requirements first, define a clear project scope, and then develop a solution around your needs.
+
+## 📬 Let's Discuss Your Project
+
+Have a problem involving images or videos?
+
+Send me a short description of what you want to detect, classify, track, or analyze. We can discuss a practical approach for your project.
 
 - **Email:** freelanceabdullah83@gmail.com
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/abdullah-mahmoudian-9176b5338/)
 - **GitHub:** [Abdullah-7799](https://github.com/Abdullah-7799)
 
-Feel free to reach out. Let's discuss your project!
+I'm open to freelance projects and technical collaborations.
+
